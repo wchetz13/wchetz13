@@ -17,6 +17,9 @@ Portfolio site: [willhetzinger.github.io](https://willhetzinger.github.io)
 | [American options](https://github.com/wchetz13/quant-lab/tree/main/american-options) | Longstaff–Schwartz regression Monte Carlo as an out-of-sample lower bound; a Bermudan tree reproduces the original paper's Table 1 |
 | [Yield curves](https://github.com/wchetz13/quant-lab/tree/main/yield-curve) | Bootstrapping discount curves from deposits and par swaps; Nelson–Siegel–Svensson fitting by variable projection |
 | [VaR and Expected Shortfall](https://github.com/wchetz13/quant-lab/tree/main/var-backtest) | Historical, Gaussian, EWMA and filtered historical simulation forecasters, scored with Kupiec, Christoffersen, Basel traffic-light and Acerbi–Székely backtests |
+| [Portfolio optimisation](https://github.com/wchetz13/quant-lab/tree/main/portfolio-opt) | Mean-variance, Spinu risk parity and Black–Litterman; a 1000-trial estimation-error study scores weights against the true parameters, where the estimated tangency portfolio (mean Sharpe 0.24) falls well below the oracle 0.39 and risk parity holds at 0.34 |
+| [Binomial and trinomial trees](https://github.com/wchetz13/quant-lab/tree/main/trees) | CRR, Jarrow–Rudd, Leisen–Reimer, Boyle trinomial and BBS/BBSR lattices measured against Black–Scholes; Leisen–Reimer is smooth and over 1000x more accurate than CRR at n=400 |
+| [GARCH volatility forecasting](https://github.com/wchetz13/quant-lab/tree/main/garch) | GARCH and GJR-GARCH maximum likelihood with t innovations; out-of-sample QLIKE and Diebold–Mariano tests rank GJR-t above EWMA and rolling windows, and indistinguishable from the true conditional variance |
 | [Purged cross-validation (ML)](https://github.com/wchetz13/quant-lab/tree/main/purged-cv) | Purged k-fold with embargo for financial machine learning; shuffled k-fold finds AUC 0.70 in pure noise, purged CV correctly reports chance |
 
 ### Engineering
